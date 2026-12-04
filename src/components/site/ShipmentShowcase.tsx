@@ -142,7 +142,7 @@ export function ShipmentShowcase() {
               <div className="flex items-center gap-5">
                 <img
                   src={mascot}
-                  alt="Milo, Movara’s logistics assistant"
+                  alt="Milo, Laneform’s logistics assistant"
                   width={1024}
                   height={1024}
                   loading="lazy"

@@ -44,7 +44,7 @@ export function HelpChat() {
       {open && (
         <div
           role="dialog"
-          aria-label="Movara help chat"
+          aria-label="Laneform help chat"
           className="mb-3 flex h-[min(600px,calc(100dvh-110px))] w-[380px] max-w-[calc(100vw-24px)] flex-col overflow-hidden rounded-lg border border-border bg-card text-card-foreground shadow-float"
         >
           <div className="flex items-center gap-3 border-b border-border bg-secondary px-4 py-3">
@@ -56,7 +56,7 @@ export function HelpChat() {
               className="h-12 w-12 object-contain"
             />
             <div className="flex-1">
-              <p className="font-display text-sm font-semibold">Milo · Movara</p>
+              <p className="font-display text-sm font-semibold">Milo · Laneform</p>
               <p className="text-xs text-muted-foreground">AI service assistant</p>
             </div>
             <Button

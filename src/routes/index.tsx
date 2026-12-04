@@ -56,6 +56,7 @@ import { HelpChat } from "@/components/site/HelpChat";
 import { SolutionPreview } from "@/components/site/SolutionPreview";
 import { ConnectedOperations } from "@/components/site/ConnectedOperations";
 import { FeatureShowcase } from "@/components/site/FeatureShowcase";
+import movaraLogo from "@/assets/movara-logo.png";
 
 const CONTACT_EMAIL = "info@eazisols.com";
 const CONTACT_PHONE = "+92 313 8484008";
@@ -86,13 +87,13 @@ function qrSrc(data: string, size = 160) {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Movara — Custom Logistics Software Development" },
+      { title: "Laneform — Custom Logistics Software Development" },
       {
         name: "description",
         content:
           "We design and build custom TMS, fleet, freight, warehouse and supply chain software around how your logistics business actually runs.",
       },
-      { property: "og:title", content: "Movara — Custom Logistics Software Development" },
+      { property: "og:title", content: "Laneform — Custom Logistics Software Development" },
       {
         property: "og:description",
         content:
@@ -115,13 +116,19 @@ const nav = [
   ["Contact", "#contact"],
 ] as const;
 
-function Logo({ dark }: { dark?: boolean }) {
+function Logo() {
   return (
-    <a href="#top" className="flex items-center gap-2 font-display text-lg font-semibold">
-      <span className="grid h-8 w-8 place-items-center rounded-lg bg-signal text-signal-foreground">
-        <Navigation className="h-4 w-4" />
-      </span>
-      <span className={dark ? "text-navy-foreground" : "text-foreground"}>Movara</span>
+    <a
+      href="#top"
+      className="inline-flex items-center gap-2.5 font-display text-lg font-semibold"
+      aria-label="Laneform"
+    >
+      <img
+        src={movaraLogo}
+        alt=""
+        className="h-10 w-10 rounded-full object-cover sm:h-11 sm:w-11"
+      />
+      <span className="text-signal">Laneform</span>
     </a>
   );
 }
@@ -140,7 +147,7 @@ function Header() {
       className={`sticky top-0 z-50 transition-all ${scrolled ? "border-b border-navy-border bg-navy/85 backdrop-blur-xl" : "bg-transparent"} text-navy-foreground`}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5">
-        <Logo dark />
+        <Logo />
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Main">
           {nav.map(([l, h]) => (
             <a
@@ -840,7 +847,7 @@ function Footer() {
         </div>
         <div className="mt-14 grid gap-10 md:grid-cols-6">
           <div className="md:col-span-2">
-            <Logo dark />
+            <Logo />
             <p className="mt-4 max-w-xs text-sm text-navy-muted">
               Custom software for logistics, transportation, freight, fleet and supply chain
               businesses.
@@ -883,7 +890,7 @@ function Footer() {
           ))}
         </div>
         <p className="mt-14 border-t border-navy-border pt-6 text-xs text-navy-muted">
-          © {new Date().getFullYear()} Movara · Built by Eazisols. All rights reserved.
+          © {new Date().getFullYear()} Laneform · Built by Eazisols. All rights reserved.
         </p>
       </div>
     </footer>
